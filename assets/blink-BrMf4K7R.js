@@ -1,0 +1,1 @@
+var e=0,t=class{wait=1.5;at=-1;again=!1;seed=++e*7919%65537;random(){return this.seed=(this.seed*75+74)%65537,this.seed/65537}step(e){if(this.at<0){if((this.wait-=e)>0)return 0;this.at=0}this.at+=e;let t=this.at;return t<.24?t<.07?t/.07:t<.1?1:(.24-t)/.14:(this.at=-1,this.again=!this.again&&this.random()<.18,this.wait=this.again?.12:2+4.5*this.random(),0)}};export{t};
