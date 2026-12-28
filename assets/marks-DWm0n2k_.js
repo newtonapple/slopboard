@@ -1,0 +1,1 @@
+var e={tell:null};function t(t,n){if(!e.tell)return n;let r=performance.now();return n.then(n=>(e.tell?.(t,r,performance.now()),n))}export{t as n,e as t};
