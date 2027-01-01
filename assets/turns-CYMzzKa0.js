@@ -1,0 +1,1 @@
+var e={count:0};export{e as t};
