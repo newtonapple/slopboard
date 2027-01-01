@@ -1,0 +1,1 @@
+import{o as e}from"./math-Sgi4uIx5.js";import{xn as t}from"./index-DyzHzrdS.js";t(`ice`);var n=(t,n)=>e(t.sway[0],t.sway[1],n/t.length)*Math.sin(n/t.wavelength*2*Math.PI);export{n as t};
