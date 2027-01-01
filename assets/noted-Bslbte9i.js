@@ -1,0 +1,1 @@
+import{_t as e}from"./index-6lT8v_oG.js";var t=new Set,n=n=>r=>{if(r instanceof e||r?.name===`Dropped`)return;let i=`Going on without: ${n}. ${r?.stack??String(r)}`;t.has(i)||(t.add(i),console.error(i))};export{n as t};
