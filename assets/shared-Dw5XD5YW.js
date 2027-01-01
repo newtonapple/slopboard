@@ -1,0 +1,1 @@
+import"./index-DrH1Zare.js";function e(e,t,n){let r=[{type:`prop`,prop:`finishArch`,s:e,u:t}];for(let i=0;i<=54;i+=9){let a=n*(.62+.38*i/54);for(let n of[-1,1])r.push({type:`prop`,prop:`bambooPole`,s:e-i,u:t+n*a,yawDeg:n*25})}return r}function t(e,t,n,r){return[...[-1,1].map(i=>({kind:`net`,spacing:4,points:[[e,t-24,n+i*(r+3)],[e,t+4,n+i*14]]}))]}export{e as n,t};
