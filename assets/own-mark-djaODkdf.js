@@ -1,1 +1,0 @@
-import{ft as e}from"./index-aAcYpxXR.js";var t={up:`M12 21V4M5 11l7-7 7 7`,down:`M12 3v17M5 13l7 7 7-7`,side:`M3 12h18M8 6l-6 6 6 6M16 6l6 6-6 6`,flight:`M2 20h5c4-14 9-14 13-3M15 14l5 4 3-6`},n={up:`stick up`,down:`stick down`,side:`stick to a side`,flight:`off a jump`},r=e=>e.way??`flight`,i=n=>e(`0 0 24 24`,`<path d="${t[r(n)]}"/>`,`own-mark`);export{r as n,i as r,n as t};
